@@ -1,0 +1,16 @@
+'use client'
+
+type HelloProps = {
+    message?: string;
+    color: string
+}
+export default function Hello(props: HelloProps){
+    console.log("rendering hello.", props);
+    return (
+        <>
+            <h4 style={{color: props.color}}>{props.message}</h4>
+            <p>This is a simple functional component</p>
+            
+        </>
+    )
+}
